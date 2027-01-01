@@ -16,7 +16,7 @@ let charadex = {};
 /* ==================================================================== */
 charadex.site = {
   title: "Koorins",
-  url: "https://koorins.com/",
+  url: "https://github.com/nauquart/Koorins-Official.git",
   description: `Welcome to the official Koorins world!`
 }
 
